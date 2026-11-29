@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Noticias</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+header,footer {
+    background: #17365d;
+    color: white;
+    padding: 25px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    padding: 15px;
+    background: #dbeaf5;
+}
+
+nav a {
+    color: #17365d;
+}
+
+main {
+    padding: 25px;
+}
+
+article {
+    padding: 20px;
+    background: #f1f5f8;
+    margin-bottom: 20px;
+}
+
+img {
+    max-width: 100%;
+}
+
+.noticias {
+    display: flex;
+    gap: 20px;
+}
+
+article {
+    width: 33%;
+}
+</style>
+    </head>
+    <body>
+        <!-- Tres noticias en una fila con Flexbox. -->
+        <!-- Tres noticias en una fila con Flexbox. -->
+        <header id="inicio">
+            <h1>Noticias</h1>
+        </header>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#contenido">Contenido</a>
+            <a href="#pie">Contacto</a>
+        </nav>
+        <main id="contenido">
+            <section class="noticias">
+                <article>
+                    <img src="imagen.svg" alt="Noticia">
+                    <h2>Noticia 1</h2>
+                    <p>Descripción de la noticia.</p>
+                </article>
+                <article>
+                    <img src="imagen.svg" alt="Noticia">
+                    <h2>Noticia 2</h2>
+                    <p>Descripción de la noticia.</p>
+                </article>
+                <article>
+                    <img src="imagen.svg" alt="Noticia">
+                    <h2>Noticia 3</h2>
+                    <p>Descripción de la noticia.</p>
+                </article>
+            </section>
+        </main>
+        <footer id="pie">Página de práctica · Contacto</footer>
+    </body>
+</html>

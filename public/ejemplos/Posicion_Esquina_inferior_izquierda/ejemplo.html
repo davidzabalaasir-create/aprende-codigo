@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Posicion Esquina inferior izquierda</title>
+        <style>
+/* Estilos generales. Adapta body y * si ya tienes una página. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 24px;
+    font-family: Arial,sans-serif;
+    line-height: 1.5;
+}
+
+/* absolute usa un ancestro posicionado; relative conserva su hueco. top y left no desplazan un elemento static. */
+.padre {
+    position: relative;
+    height: 300px;
+    background: lightblue;
+    margin: 30px;
+}
+
+.caja {
+    background: coral;
+    padding: 20px;
+    width: 140px;
+}
+
+.caja {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+</style>
+    </head>
+    <body>
+        <!-- absolute usa un ancestro posicionado; relative conserva su hueco. top y left no desplazan un elemento static. -->
+        <div class="padre">
+            <div class="caja">Caja</div>
+            <p>Texto en el flujo normal.</p>
+        </div>
+    </body>
+</html>

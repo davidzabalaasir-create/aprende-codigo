@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Hover Seleccion de tarjetas</title>
+        <style>
+/* Estilos generales. Adapta body y * si ya tienes una página. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 24px;
+    font-family: Arial,sans-serif;
+    line-height: 1.5;
+}
+
+/* Prueba el ratón sobre los elementos. El selector indica qué elemento cambia y si depende de su contenedor. */
+section {
+    display: flex;
+    gap: 20px;
+}
+
+article {
+    padding: 30px;
+    background: #eee;
+}
+
+article:hover {
+    background: navy;
+    color: white;
+}
+</style>
+    </head>
+    <body>
+        <!-- Prueba el ratón sobre los elementos. El selector indica qué elemento cambia y si depende de su contenedor. -->
+        <section>
+            <article>Uno</article>
+            <article>Dos</article>
+            <article>Tres</article>
+        </section>
+    </body>
+</html>

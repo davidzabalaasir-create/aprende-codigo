@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Hover Enlace desde tarjeta</title>
+        <style>
+/* Estilos generales. Adapta body y * si ya tienes una página. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 24px;
+    font-family: Arial,sans-serif;
+    line-height: 1.5;
+}
+
+/* Prueba el ratón sobre los elementos. El selector indica qué elemento cambia y si depende de su contenedor. */
+article {
+    padding: 25px;
+    background: #eee;
+}
+
+article:hover a {
+    color: red;
+    text-decoration: underline;
+}
+</style>
+    </head>
+    <body>
+        <!-- Prueba el ratón sobre los elementos. El selector indica qué elemento cambia y si depende de su contenedor. -->
+        <article>
+            <h2>Mi tarjeta</h2>
+            <a href="#">Ver más</a>
+        </article>
+    </body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Tabla Cabecera agrupada</title>
+        <style>
+/* Estilos generales. Adapta body y * si ya tienes una página. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 24px;
+    font-family: Arial,sans-serif;
+    line-height: 1.5;
+}
+
+/* Observa la estructura de filas y columnas. colspan une columnas y rowspan une filas: no dupliques las celdas ocupadas. */
+table {
+    border-collapse: collapse;
+    width: 80%;
+    margin: 20px auto;
+}
+
+th,td {
+    border: 1px solid #333;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background: lightblue;
+}
+
+caption {
+    font-size: 24px;
+    padding: 15px;
+}
+</style>
+    </head>
+    <body>
+        <!-- Observa la estructura de filas y columnas. colspan une columnas y rowspan une filas: no dupliques las celdas ocupadas. -->
+        <table>
+            <tr>
+                <th rowspan="2">Alumno</th>
+                <th colspan="2">Notas</th>
+            </tr>
+            <tr>
+                <th>HTML</th>
+                <th>CSS</th>
+            </tr>
+            <tr>
+                <td>Ana</td>
+                <td>8</td>
+                <td>9</td>
+            </tr>
+        </table>
+    </body>
+</html>

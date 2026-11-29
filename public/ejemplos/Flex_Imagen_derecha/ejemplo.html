@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Flex Imagen derecha</title>
+        <style>
+/* Estilos generales. Adapta body y * si ya tienes una página. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 24px;
+    font-family: Arial,sans-serif;
+    line-height: 1.5;
+}
+
+/* Composición de página con Flexbox. Modifica anchos, separación y alineación de los elementos hijos. */
+section {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+p {
+    width: 60%;
+}
+
+img {
+    width: 30%;
+}
+</style>
+    </head>
+    <body>
+        <!-- Composición de página con Flexbox. Modifica anchos, separación y alineación de los elementos hijos. -->
+        <section>
+            <p>El texto se escribe primero.</p>
+            <img src="imagen.svg" alt="Paisaje de ejemplo">
+        </section>
+    </body>
+</html>

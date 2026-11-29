@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Flex Comparativa dos equipos</title>
+        <style>
+/* Estilos generales. Adapta body y * si ya tienes una página. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 24px;
+    font-family: Arial,sans-serif;
+    line-height: 1.5;
+}
+
+/* Composición de página con Flexbox. Modifica anchos, separación y alineación de los elementos hijos. */
+section {
+    display: flex;
+    gap: 30px;
+}
+
+article {
+    width: 45%;
+    padding: 20px;
+    background: #eee;
+}
+</style>
+    </head>
+    <body>
+        <!-- Composición de página con Flexbox. Modifica anchos, separación y alineación de los elementos hijos. -->
+        <section>
+            <article>
+                <h2>Equipo A</h2>
+                <p>8 GB RAM</p>
+            </article>
+            <article>
+                <h2>Equipo B</h2>
+                <p>16 GB RAM</p>
+            </article>
+        </section>
+    </body>
+</html>

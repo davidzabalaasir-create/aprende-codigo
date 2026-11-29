@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Posicion Aviso fijo abajo izquierda</title>
+        <style>
+/* Estilos generales. Adapta body y * si ya tienes una página. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 24px;
+    font-family: Arial,sans-serif;
+    line-height: 1.5;
+}
+
+/* fixed se mantiene en la ventana. Reserva espacio si tapa el contenido. */
+body {
+    min-height: 1500px;
+    padding: 70px 20px;
+}
+
+.aviso {
+    position: fixed;
+    background: navy;
+    color: white;
+    padding: 20px;
+    bottom: 20px;
+    left: 20px;
+}
+</style>
+    </head>
+    <body>
+        <!-- fixed se mantiene en la ventana. Reserva espacio si tapa el contenido. -->
+        <h1>Desplaza la página</h1>
+        <p>El aviso se mantiene visible.</p>
+        <div class="aviso">Aviso fijo</div>
+    </body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Flex orden</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+.fila {
+    display: flex;
+    background: #ddd;
+    padding: 15px;
+    gap: 15px;
+}
+
+.fila > div {
+    background: lightblue;
+    padding: 20px;
+}
+
+.fila {
+    flex-direction: row;
+}
+
+.especial {
+    order: 3;
+}
+</style>
+    </head>
+    <body>
+        <!-- order cambia el orden visual, no el orden del HTML. -->
+        <!-- order cambia el orden visual, no el orden del HTML. -->
+        <div class="fila">
+            <div>Uno</div>
+            <div class="especial">Dos</div>
+            <div>Tres</div>
+        </div>
+    </body>
+</html>

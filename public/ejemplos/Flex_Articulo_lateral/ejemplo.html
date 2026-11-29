@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Flex Articulo lateral</title>
+        <style>
+/* Estilos generales. Adapta body y * si ya tienes una página. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 24px;
+    font-family: Arial,sans-serif;
+    line-height: 1.5;
+}
+
+/* Composición de página con Flexbox. Modifica anchos, separación y alineación de los elementos hijos. */
+main {
+    display: flex;
+    gap: 20px;
+}
+
+article {
+    width: 70%;
+}
+
+aside {
+    width: 30%;
+    background: #eee;
+    padding: 20px;
+}
+</style>
+    </head>
+    <body>
+        <!-- Composición de página con Flexbox. Modifica anchos, separación y alineación de los elementos hijos. -->
+        <main>
+            <article>
+                <h1>Artículo</h1>
+                <p>Texto principal.</p>
+            </article>
+            <aside>Contenido lateral</aside>
+        </main>
+    </body>
+</html>

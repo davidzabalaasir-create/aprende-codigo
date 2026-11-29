@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Tabla Precio con oferta</title>
+        <style>
+/* Estilos generales. Adapta body y * si ya tienes una página. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 24px;
+    font-family: Arial,sans-serif;
+    line-height: 1.5;
+}
+
+/* Observa la estructura de filas y columnas. colspan une columnas y rowspan une filas: no dupliques las celdas ocupadas. */
+table {
+    border-collapse: collapse;
+    width: 80%;
+    margin: 20px auto;
+}
+
+th,td {
+    border: 1px solid #333;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background: lightblue;
+}
+
+caption {
+    font-size: 24px;
+    padding: 15px;
+}
+</style>
+    </head>
+    <body>
+        <!-- Observa la estructura de filas y columnas. colspan une columnas y rowspan une filas: no dupliques las celdas ocupadas. -->
+        <table>
+            <tr>
+                <th>Producto</th>
+                <th colspan="2">Precio</th>
+            </tr>
+            <tr>
+                <td rowspan="2">Equipo</td>
+                <td>Normal</td>
+                <td>600 €</td>
+            </tr>
+            <tr>
+                <td>Oferta</td>
+                <td>500 €</td>
+            </tr>
+        </table>
+    </body>
+</html>

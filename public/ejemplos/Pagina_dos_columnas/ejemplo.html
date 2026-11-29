@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Pagina dos columnas</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+header,footer {
+    background: #17365d;
+    color: white;
+    padding: 25px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    padding: 15px;
+    background: #dbeaf5;
+}
+
+nav a {
+    color: #17365d;
+}
+
+main {
+    padding: 25px;
+}
+
+article {
+    padding: 20px;
+    background: #f1f5f8;
+    margin-bottom: 20px;
+}
+
+img {
+    max-width: 100%;
+}
+
+.columnas {
+    display: flex;
+    gap: 25px;
+}
+
+section {
+    width: 70%;
+}
+
+aside {
+    width: 30%;
+    background: lightblue;
+    padding: 20px;
+}
+</style>
+    </head>
+    <body>
+        <!-- Estructura reutilizable de cabecera, menú, dos columnas y pie. -->
+        <!-- Estructura reutilizable de cabecera, menú, dos columnas y pie. -->
+        <header id="inicio">
+            <h1>Pagina dos columnas</h1>
+        </header>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#contenido">Contenido</a>
+            <a href="#pie">Contacto</a>
+        </nav>
+        <main id="contenido">
+            <div class="columnas">
+                <section>
+                    <h2>Contenido principal</h2>
+                    <p>Texto de la página.</p>
+                    <p>Segundo párrafo de ejemplo.</p>
+                </section>
+                <aside>
+                    <h2>Información adicional</h2>
+                    <p>Barra lateral.</p>
+                </aside>
+            </div>
+        </main>
+        <footer id="pie">Página de práctica · Contacto</footer>
+    </body>
+</html>

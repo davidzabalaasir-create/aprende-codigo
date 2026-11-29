@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Selector hijo directo</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+.zona > p {
+    color: purple;
+    background: lightyellow;
+}
+</style>
+    </head>
+    <body>
+        <!-- El signo > selecciona solo hijos directos. -->
+        <!-- El signo > selecciona solo hijos directos. -->
+        <div class="zona">
+            <p>Hijo directo</p>
+            <section>
+                <p>Nieto</p>
+            </section>
+        </div>
+    </body>
+</html>

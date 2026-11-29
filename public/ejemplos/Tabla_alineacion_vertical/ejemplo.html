@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Tabla alineacion vertical</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+table {
+    border-collapse: collapse;
+    margin: 20px auto;
+}
+
+th,td {
+    border: 1px solid #333;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background: #dbeaf5;
+}
+
+td {
+    height: 180px;
+}
+
+.arriba {
+    vertical-align: top;
+}
+
+.medio {
+    vertical-align: middle;
+}
+
+.abajo {
+    vertical-align: bottom;
+}
+</style>
+    </head>
+    <body>
+        <!-- vertical-align sirve en celdas de tabla; no centra cualquier div. -->
+        <!-- vertical-align sirve en celdas de tabla; no centra cualquier div. -->
+        <table>
+            <tr>
+                <td class="arriba">Arriba</td>
+                <td class="medio">Medio</td>
+                <td class="abajo">Abajo</td>
+            </tr>
+        </table>
+    </body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Caja Padding horizontal</title>
+        <style>
+/* Estilos generales. Adapta body y * si ya tienes una página. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 24px;
+    font-family: Arial,sans-serif;
+    line-height: 1.5;
+}
+
+/* Margin es espacio exterior y padding es interior. Para cuatro valores: arriba, derecha, abajo, izquierda. */
+.caja {
+    background: lightblue;
+    padding: 15px;
+    border: 1px solid #333;
+    padding: 0 40px;
+}
+</style>
+    </head>
+    <body>
+        <!-- Margin es espacio exterior y padding es interior. Para cuatro valores: arriba, derecha, abajo, izquierda. -->
+        <p>Antes de la caja</p>
+        <div class="caja">Contenido de la caja. </div>
+        <p>Después de la caja</p>
+    </body>
+</html>

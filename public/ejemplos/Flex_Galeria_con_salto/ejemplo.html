@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Flex Galeria con salto</title>
+        <style>
+/* Estilos generales. Adapta body y * si ya tienes una página. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 24px;
+    font-family: Arial,sans-serif;
+    line-height: 1.5;
+}
+
+/* Composición de página con Flexbox. Modifica anchos, separación y alineación de los elementos hijos. */
+section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+img {
+    width: 28%;
+}
+</style>
+    </head>
+    <body>
+        <!-- Composición de página con Flexbox. Modifica anchos, separación y alineación de los elementos hijos. -->
+        <section>
+            <img src="imagen.svg" alt="Paisaje de ejemplo">
+            <img src="imagen.svg" alt="Paisaje de ejemplo">
+            <img src="imagen.svg" alt="Paisaje de ejemplo">
+            <img src="imagen.svg" alt="Paisaje de ejemplo">
+            <img src="imagen.svg" alt="Paisaje de ejemplo">
+            <img src="imagen.svg" alt="Paisaje de ejemplo">
+        </section>
+    </body>
+</html>

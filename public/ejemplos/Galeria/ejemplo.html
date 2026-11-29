@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Galeria</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+header,footer {
+    background: #17365d;
+    color: white;
+    padding: 25px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    padding: 15px;
+    background: #dbeaf5;
+}
+
+nav a {
+    color: #17365d;
+}
+
+main {
+    padding: 25px;
+}
+
+article {
+    padding: 20px;
+    background: #f1f5f8;
+    margin-bottom: 20px;
+}
+
+img {
+    max-width: 100%;
+}
+
+.fotos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+figure {
+    width: 28%;
+    margin: 0;
+}
+
+figcaption {
+    text-align: center;
+    padding: 10px;
+}
+</style>
+    </head>
+    <body>
+        <!-- Galería de seis imágenes con pie, distribuida con flex. -->
+        <!-- Galería de seis imágenes con pie, distribuida con flex. -->
+        <header id="inicio">
+            <h1>Galeria</h1>
+        </header>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#contenido">Contenido</a>
+            <a href="#pie">Contacto</a>
+        </nav>
+        <main id="contenido">
+            <section class="fotos">
+                <figure>
+                    <img src="imagen.svg" alt="Foto 1">
+                    <figcaption>Foto 1</figcaption>
+                </figure>
+                <figure>
+                    <img src="imagen.svg" alt="Foto 2">
+                    <figcaption>Foto 2</figcaption>
+                </figure>
+                <figure>
+                    <img src="imagen.svg" alt="Foto 3">
+                    <figcaption>Foto 3</figcaption>
+                </figure>
+                <figure>
+                    <img src="imagen.svg" alt="Foto 4">
+                    <figcaption>Foto 4</figcaption>
+                </figure>
+                <figure>
+                    <img src="imagen.svg" alt="Foto 5">
+                    <figcaption>Foto 5</figcaption>
+                </figure>
+                <figure>
+                    <img src="imagen.svg" alt="Foto 6">
+                    <figcaption>Foto 6</figcaption>
+                </figure>
+            </section>
+        </main>
+        <footer id="pie">Página de práctica · Contacto</footer>
+    </body>
+</html>

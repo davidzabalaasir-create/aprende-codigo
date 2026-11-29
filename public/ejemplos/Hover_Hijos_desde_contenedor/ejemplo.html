@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Hover Hijos desde contenedor</title>
+        <style>
+/* Estilos generales. Adapta body y * si ya tienes una página. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 24px;
+    font-family: Arial,sans-serif;
+    line-height: 1.5;
+}
+
+/* Prueba el ratón sobre los elementos. El selector indica qué elemento cambia y si depende de su contenedor. */
+section {
+    padding: 25px;
+    border: 1px solid;
+}
+
+section:hover p {
+    background: lightblue;
+}
+</style>
+    </head>
+    <body>
+        <!-- Prueba el ratón sobre los elementos. El selector indica qué elemento cambia y si depende de su contenedor. -->
+        <section>
+            <p>Primer hijo</p>
+            <p>Segundo hijo</p>
+        </section>
+    </body>
+</html>

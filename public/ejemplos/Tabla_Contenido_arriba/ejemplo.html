@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Tabla Contenido arriba</title>
+        <style>
+/* Estilos generales. Adapta body y * si ya tienes una página. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 24px;
+    font-family: Arial,sans-serif;
+    line-height: 1.5;
+}
+
+/* Observa la estructura de filas y columnas. colspan une columnas y rowspan une filas: no dupliques las celdas ocupadas. */
+table {
+    border-collapse: collapse;
+    width: 80%;
+    margin: 20px auto;
+}
+
+th,td {
+    border: 1px solid #333;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background: lightblue;
+}
+
+caption {
+    font-size: 24px;
+    padding: 15px;
+}
+
+td {
+    height: 140px;
+    vertical-align: top;
+}
+</style>
+    </head>
+    <body>
+        <!-- Observa la estructura de filas y columnas. colspan une columnas y rowspan une filas: no dupliques las celdas ocupadas. -->
+        <div class="envoltorio">
+            <table>
+                <caption>Contenido arriba</caption>
+                <thead>
+                    <tr>
+                        <th>A</th>
+                        <th>B</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Dato 1</td>
+                        <td>Dato 2</td>
+                    </tr>
+                    <tr>
+                        <td>Dato 3</td>
+                        <td>Dato 4</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </body>
+</html>

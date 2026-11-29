@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Posicion Tarjeta girada aviso</title>
+        <style>
+/* Estilos generales. Adapta body y * si ya tienes una página. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 24px;
+    font-family: Arial,sans-serif;
+    line-height: 1.5;
+}
+
+/* Comprueba el desplazamiento y los límites del contenedor. Ajusta top, left, right, bottom y z-index según el ejercicio. */
+article {
+    position: relative;
+    width: 260px;
+    height: 250px;
+    margin: 70px;
+    background: lightblue;
+    transform: rotate(-8deg);
+    padding: 20px;
+}
+
+span {
+    position: absolute;
+    top: 15px;
+    right: 10px;
+    background: gold;
+    padding: 10px;
+}
+</style>
+    </head>
+    <body>
+        <!-- Comprueba el desplazamiento y los límites del contenedor. Ajusta top, left, right, bottom y z-index según el ejercicio. -->
+        <article>
+            <h2>Tarjeta</h2>
+            <span>Oferta</span>
+        </article>
+    </body>
+</html>

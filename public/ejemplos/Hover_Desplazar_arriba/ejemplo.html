@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Hover Desplazar arriba</title>
+        <style>
+/* Estilos generales. Adapta body y * si ya tienes una página. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 24px;
+    font-family: Arial,sans-serif;
+    line-height: 1.5;
+}
+
+/* El efecto se activa con :hover. Algunos cambios de tamaño o espacio desplazan los elementos vecinos. */
+.objetivo {
+    display: block;
+    width: 300px;
+    padding: 20px;
+    margin: 30px;
+    border: 3px solid navy;
+    background: white;
+    color: navy;
+}
+
+.objetivo:hover {
+    position: relative;
+    top: -10px;
+}
+</style>
+    </head>
+    <body>
+        <!-- El efecto se activa con :hover. Algunos cambios de tamaño o espacio desplazan los elementos vecinos. -->
+        <div class="objetivo">Pasa el ratón sobre este elemento.</div>
+    </body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Tabla totales</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+table {
+    border-collapse: collapse;
+    margin: 20px auto;
+}
+
+th,td {
+    border: 1px solid #333;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background: #dbeaf5;
+}
+
+tfoot {
+    background: gold;
+}
+</style>
+    </head>
+    <body>
+        <!-- tfoot contiene el resumen; HTML no calcula el total automáticamente. -->
+        <!-- tfoot contiene el resumen; HTML no calcula el total automáticamente. -->
+        <table>
+            <thead>
+                <tr>
+                    <th>Producto</th>
+                    <th>Precio</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Cuaderno</td>
+                    <td>3 €</td>
+                </tr>
+                <tr>
+                    <td>Bolígrafo</td>
+                    <td>2 €</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <th>Total</th>
+                    <td>5 €</td>
+                </tr>
+            </tfoot>
+        </table>
+    </body>
+</html>

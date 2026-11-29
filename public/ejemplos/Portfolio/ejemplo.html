@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Portfolio</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+header,footer {
+    background: #17365d;
+    color: white;
+    padding: 25px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    padding: 15px;
+    background: #dbeaf5;
+}
+
+nav a {
+    color: #17365d;
+}
+
+main {
+    padding: 25px;
+}
+
+article {
+    padding: 20px;
+    background: #f1f5f8;
+    margin-bottom: 20px;
+}
+
+img {
+    max-width: 100%;
+}
+
+.proyectos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+article {
+    width: 45%;
+}
+</style>
+    </head>
+    <body>
+        <!-- Lista de proyectos en dos columnas que permiten salto de línea. -->
+        <!-- Lista de proyectos en dos columnas que permiten salto de línea. -->
+        <header id="inicio">
+            <h1>Portfolio</h1>
+        </header>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#contenido">Contenido</a>
+            <a href="#pie">Contacto</a>
+        </nav>
+        <main id="contenido">
+            <p>Mis proyectos de HTML y CSS.</p>
+            <div class="proyectos">
+                <article>
+                    <img src="imagen.svg" alt="Proyecto">
+                    <h2>Proyecto 1</h2>
+                    <p>Descripción del trabajo.</p>
+                </article>
+                <article>
+                    <img src="imagen.svg" alt="Proyecto">
+                    <h2>Proyecto 2</h2>
+                    <p>Descripción del trabajo.</p>
+                </article>
+                <article>
+                    <img src="imagen.svg" alt="Proyecto">
+                    <h2>Proyecto 3</h2>
+                    <p>Descripción del trabajo.</p>
+                </article>
+                <article>
+                    <img src="imagen.svg" alt="Proyecto">
+                    <h2>Proyecto 4</h2>
+                    <p>Descripción del trabajo.</p>
+                </article>
+            </div>
+        </main>
+        <footer id="pie">Página de práctica · Contacto</footer>
+    </body>
+</html>

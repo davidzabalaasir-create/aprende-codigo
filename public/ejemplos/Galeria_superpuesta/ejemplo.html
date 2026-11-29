@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Galeria superpuesta</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+.galeria {
+    position: relative;
+    height: 350px;
+}
+
+img {
+    position: absolute;
+    width: 220px;
+    border: 8px solid white;
+    top: 60px;
+}
+
+.uno {
+    left: 40px;
+    transform: rotate(-15deg);
+}
+
+.dos {
+    left: 160px;
+    transform: rotate(15deg);
+}
+
+img:hover {
+    z-index: 5;
+}
+</style>
+    </head>
+    <body>
+        <!-- Pasa el ratón para traer una foto delante. -->
+        <!-- Pasa el ratón para traer una foto delante. -->
+        <div class="galeria">
+            <img class="uno" src="imagen.svg" alt="Foto uno">
+            <img class="dos" src="imagen.svg" alt="Foto dos">
+        </div>
+    </body>
+</html>
