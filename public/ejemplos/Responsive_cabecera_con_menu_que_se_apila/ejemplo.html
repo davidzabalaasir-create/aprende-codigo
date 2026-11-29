@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Responsive · cabecera con menú que se apila</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.cabecera {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 16px;
+    background: #1e293b;
+    color: white;
+    border-radius: 12px;
+}
+
+.logo {
+    font-size: 20px;
+}
+
+.cabecera nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.cabecera a {
+    color: #cbd5e1;
+    text-decoration: none;
+}
+
+@media (min-width:640px) {
+    .cabecera {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+}
+</style>
+    </head>
+    <body>
+        <!-- Logotipo y menú en fila en pantallas anchas; en el móvil el menú baja debajo del logotipo. -->
+        <p class="nota">Abre el ejemplo y cambia el ancho de la ventana para ver el cambio.</p>
+        <header class="cabecera">
+            <strong class="logo">Aula Norte</strong>
+            <nav>
+                <a href="#">Inicio</a>
+                <a href="#">Cursos</a>
+                <a href="#">Contacto</a>
+            </nav>
+        </header>
+    </body>
+</html>

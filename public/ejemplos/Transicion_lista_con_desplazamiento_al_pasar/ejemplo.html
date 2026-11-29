@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Transición · lista con desplazamiento al pasar</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.opciones {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    width: 260px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #cbd5e1;
+}
+
+.opciones a {
+    display: block;
+    padding: 12px 16px;
+    color: #1e293b;
+    text-decoration: none;
+    border-left: 4px solid transparent;
+    transition: padding-left .25s,border-color .25s,background-color .25s;
+}
+
+.opciones a:hover {
+    padding-left: 26px;
+    border-left-color: #2563eb;
+    background: #eff6ff;
+}
+</style>
+    </head>
+    <body>
+        <!-- Cada opción crece su padding-left y colorea su borde izquierdo al pasar el ratón. -->
+        <ul class="opciones">
+            <li><a href="#">Mis pedidos</a></li>
+            <li><a href="#">Direcciones</a></li>
+            <li><a href="#">Métodos de envío</a></li>
+            <li><a href="#">Ayuda</a></li>
+        </ul>
+    </body>
+</html>

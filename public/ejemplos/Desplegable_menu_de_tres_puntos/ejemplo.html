@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Desplegable · menú de tres puntos</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f1f5f9;
+    color: #1e293b;
+    min-height: 340px;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.flotante {
+    position: relative;
+    display: inline-block;
+}
+
+.flotante > summary {
+    list-style: none;
+    cursor: pointer;
+}
+
+.flotante > summary::-webkit-details-marker {
+    display: none;
+}
+
+.lista {
+    position: absolute;
+    z-index: 5;
+    list-style: none;
+    margin: 6px 0 0;
+    padding: 6px 0;
+    min-width: 200px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 12px 30px rgba(15,23,42,.18);
+}
+
+.lista a {
+    display: block;
+    padding: 10px 16px;
+    color: #1e293b;
+    text-decoration: none;
+}
+
+.lista a:hover {
+    background: #f1f5f9;
+}
+
+.tarjeta {
+    position: relative;
+    max-width: 340px;
+    padding: 18px;
+    background: white;
+    border-radius: 12px;
+}
+
+.tarjeta h3 {
+    margin: 0 0 4px;
+}
+
+.acciones {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+.acciones summary {
+    width: 34px;
+    height: 34px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    font-size: 20px;
+}
+
+.acciones summary:hover {
+    background: #f1f5f9;
+}
+
+.derecha {
+    right: 0;
+}
+</style>
+    </head>
+    <body>
+        <!-- El botón ⋯ abre las acciones de una tarjeta; la lista se coloca en la esquina superior derecha. -->
+        <article class="tarjeta">
+            <h3>Práctica 4 · Formularios</h3>
+            <p>Entrega el viernes.</p>
+            <details class="flotante acciones">
+                <summary aria-label="Más acciones">⋯</summary>
+                <ul class="lista derecha">
+                    <li><a href="#">Abrir</a></li>
+                    <li><a href="#">Compartir</a></li>
+                    <li><a href="#">Archivar</a></li>
+                </ul>
+            </details>
+        </article>
+    </body>
+</html>

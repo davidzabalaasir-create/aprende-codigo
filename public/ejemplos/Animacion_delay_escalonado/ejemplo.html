@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Animación · delay escalonado</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.cascada {
+    display: grid;
+    gap: 8px;
+    max-width: 320px;
+}
+
+.cascada span {
+    padding: 12px 16px;
+    background: #2563eb;
+    color: white;
+    font-weight: bold;
+    border-radius: 8px;
+    animation: entrar .5s ease-out both;
+}
+
+.cascada span:nth-child(2) {
+    animation-delay: .15s;
+}
+
+.cascada span:nth-child(3) {
+    animation-delay: .3s;
+}
+
+.cascada span:nth-child(4) {
+    animation-delay: .45s;
+}
+
+.cascada span:nth-child(5) {
+    animation-delay: .6s;
+}
+
+@keyframes entrar {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+    }
+}
+</style>
+    </head>
+    <body>
+        <!-- Cada barra tiene un animation-delay mayor que la anterior, creando una entrada en cascada. Recarga para repetir. -->
+        <div class="cascada">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>Flexbox</span>
+            <span>Grid</span>
+            <span>Animaciones</span>
+        </div>
+    </body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Responsive · barra de herramientas que se envuelve</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.herramientas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 10px;
+    background: white;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+}
+
+button {
+    padding: 8px 12px;
+    font: inherit;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    background: #f8fafc;
+}
+
+.derecha {
+    margin-left: auto;
+    display: flex;
+    gap: 8px;
+}
+</style>
+    </head>
+    <body>
+        <!-- Botones con flex-wrap; el grupo de la derecha se separa con margin-left: auto y baja de línea si no cabe. -->
+        <p class="nota">Abre el ejemplo y cambia el ancho de la ventana para ver el cambio.</p>
+        <div class="herramientas">
+            <button type="button">Negrita</button>
+            <button type="button">Cursiva</button>
+            <button type="button">Lista</button>
+            <button type="button">Enlace</button>
+            <span class="derecha">
+                <button type="button">Deshacer</button>
+                <button type="button">Guardar</button>
+            </span>
+        </div>
+    </body>
+</html>

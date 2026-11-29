@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Grid · subgrid en columnas</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.rejilla {
+    display: grid;
+    gap: 10px;
+    padding: 10px;
+    background: #e2e8f0;
+    border-radius: 12px;
+}
+
+.item {
+    overflow-wrap: anywhere;
+    padding: 16px;
+    background: #2563eb;
+    color: white;
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.item:nth-child(2) {
+    background: #7c3aed;
+}
+
+.item:nth-child(3) {
+    background: #db2777;
+}
+
+.item:nth-child(4) {
+    background: #ea580c;
+}
+
+.item:nth-child(5) {
+    background: #16a34a;
+}
+
+.item:nth-child(6) {
+    background: #0891b2;
+}
+
+.lista {
+    grid-template-columns: auto 1fr auto;
+    background: white;
+}
+
+.fila {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: subgrid;
+    padding: 10px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.fila span:last-child {
+    font-weight: bold;
+    color: #2563eb;
+}
+</style>
+    </head>
+    <body>
+        <!-- grid-template-columns: subgrid hace que las filas de una lista compartan las columnas del padre. -->
+        <div class="rejilla lista">
+            <div class="fila"><span>Ana</span><span>Diseño</span><span>9</span></div>
+            <div class="fila"><span>Roberto</span><span>Programación web</span><span>7</span></div>
+            <div class="fila"><span>Inés</span><span>Fotografía</span><span>8</span></div>
+        </div>
+    </body>
+</html>

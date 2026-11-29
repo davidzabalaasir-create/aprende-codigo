@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Formulario · filtros de búsqueda</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+.formulario {
+    max-width: 440px;
+    padding: 24px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.12);
+}
+
+.campo {
+    display: grid;
+    grid-template-columns: minmax(0,1fr);
+    gap: 6px;
+    margin-bottom: 16px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, select, textarea, button {
+    font: inherit;
+}
+
+.control {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #94a3b8;
+    border-radius: 8px;
+    background: white;
+    color: #1e293b;
+}
+
+.ayuda {
+    margin: 0;
+    font-size: 13px;
+    color: #64748b;
+    font-weight: normal;
+}
+
+.enviar {
+    padding: 12px 22px;
+    border: 0;
+    border-radius: 8px;
+    background: #2563eb;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+}
+
+input[type=file] {
+    max-width: 100%;
+}
+
+.filtros {
+    width: 260px;
+    padding: 18px;
+    background: white;
+    border-radius: 14px;
+    display: grid;
+    gap: 10px;
+}
+
+.filtros h2 {
+    margin: 0;
+}
+
+fieldset {
+    display: grid;
+    gap: 4px;
+    border: 0;
+    border-top: 1px solid #e2e8f0;
+    padding: 10px 0 0;
+    margin: 0;
+}
+
+legend {
+    font-weight: bold;
+}
+
+fieldset label {
+    font-weight: normal;
+}
+
+select {
+    padding: 8px;
+    border: 1px solid #94a3b8;
+    border-radius: 8px;
+}
+</style>
+    </head>
+    <body>
+        <!-- Panel lateral de filtros con casillas, rango de precio y orden, agrupado con fieldset. -->
+        <form class="filtros" action="#">
+            <h2>Filtrar</h2>
+            <fieldset>
+                <legend>Categoría</legend>
+                <label><input type="checkbox" name="cat" value="libros"> Libros</label>
+                <label><input type="checkbox" name="cat" value="cursos"> Cursos</label>
+                <label><input type="checkbox" name="cat" value="talleres"> Talleres</label>
+            </fieldset>
+            <fieldset>
+                <legend>Precio máximo</legend>
+                <input type="range" name="precio" min="0" max="200" value="80" aria-label="Precio máximo">
+            </fieldset>
+            <label for="orden">Ordenar por</label>
+            <select id="orden" name="orden"><option>Más recientes</option><option>Precio</option></select>
+            <button class="enviar" type="submit">Aplicar</button>
+        </form>
+    </body>
+</html>

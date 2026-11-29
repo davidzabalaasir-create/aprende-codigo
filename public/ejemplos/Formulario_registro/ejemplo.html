@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Formulario · registro</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+.formulario {
+    max-width: 440px;
+    padding: 24px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.12);
+}
+
+.campo {
+    display: grid;
+    grid-template-columns: minmax(0,1fr);
+    gap: 6px;
+    margin-bottom: 16px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, select, textarea, button {
+    font: inherit;
+}
+
+.control {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #94a3b8;
+    border-radius: 8px;
+    background: white;
+    color: #1e293b;
+}
+
+.ayuda {
+    margin: 0;
+    font-size: 13px;
+    color: #64748b;
+    font-weight: normal;
+}
+
+.enviar {
+    padding: 12px 22px;
+    border: 0;
+    border-radius: 8px;
+    background: #2563eb;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+}
+
+input[type=file] {
+    max-width: 100%;
+}
+
+h1 {
+    margin: 0 0 16px;
+}
+
+.normas {
+    display: flex;
+    gap: 8px;
+    font-weight: normal;
+    margin-bottom: 16px;
+}
+</style>
+    </head>
+    <body>
+        <!-- Formulario de alta con nombre, correo, contraseña y aceptación de normas, todos obligatorios. -->
+        <form class="formulario" action="#">
+            <h1>Crear cuenta</h1>
+            <div class="campo">
+                <label for="rn">Nombre</label>
+                <input class="control" id="rn" name="nombre" autocomplete="name" required>
+            </div>
+            <div class="campo">
+                <label for="re">Correo</label>
+                <input class="control" id="re" name="correo" type="email" autocomplete="email" required>
+            </div>
+            <div class="campo">
+                <label for="rp">Contraseña</label>
+                <input class="control" id="rp" name="clave" type="password" minlength="8" autocomplete="new-password" required>
+                <p class="ayuda">Al menos 8 caracteres.</p>
+            </div>
+            <label class="normas"><input type="checkbox" name="normas" required> Acepto las normas de uso</label>
+            <button class="enviar" type="submit">Crear cuenta</button>
+        </form>
+    </body>
+</html>

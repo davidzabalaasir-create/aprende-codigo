@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Transición · foco del teclado con transición</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.menu {
+    display: flex;
+    gap: 16px;
+}
+
+.menu a {
+    padding: 10px 16px;
+    border-radius: 8px;
+    color: #1e293b;
+    background: white;
+    text-decoration: none;
+    font-weight: bold;
+    outline: 3px solid transparent;
+    outline-offset: 6px;
+    transition: outline-color .2s,outline-offset .2s;
+}
+
+.menu a:focus-visible {
+    outline-color: #2563eb;
+    outline-offset: 2px;
+}
+</style>
+    </head>
+    <body>
+        <!-- :focus-visible muestra un contorno grueso solo al navegar con el teclado. Pulsa Tab para verlo. -->
+        <p class="nota">Pulsa la tecla Tab para ir de un enlace a otro.</p>
+        <nav class="menu">
+            <a href="#">Inicio</a>
+            <a href="#">Cursos</a>
+            <a href="#">Contacto</a>
+        </nav>
+    </body>
+</html>

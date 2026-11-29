@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Responsive · función min</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.caja {
+    width: min(100%,500px);
+    padding: 20px;
+    background: #dbeafe;
+    border-radius: 12px;
+}
+</style>
+    </head>
+    <body>
+        <!-- width: min(100%, 500px) usa el valor más pequeño: 500px en pantallas grandes y el 100 % en las pequeñas. -->
+        <p class="nota">Abre el ejemplo y cambia el ancho de la ventana para ver el cambio.</p>
+        <div class="caja">width: min(100%, 500px)</div>
+    </body>
+</html>

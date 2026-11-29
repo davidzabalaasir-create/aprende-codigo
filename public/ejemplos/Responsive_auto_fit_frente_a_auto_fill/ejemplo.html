@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Responsive · auto-fit frente a auto-fill</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.tarjeta {
+    padding: 16px;
+    background: white;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+}
+
+.tarjeta h2 {
+    margin: 0 0 4px;
+    font-size: 18px;
+}
+
+.tarjeta p {
+    margin: 0;
+    color: #64748b;
+}
+
+h3 {
+    margin: 12px 0 6px;
+}
+
+.rejilla {
+    display: grid;
+    gap: 12px;
+    padding: 8px;
+    border: 2px dashed #cbd5e1;
+    border-radius: 12px;
+}
+
+.fit {
+    grid-template-columns: repeat(auto-fit,minmax(150px,1fr));
+}
+
+.fill {
+    grid-template-columns: repeat(auto-fill,minmax(150px,1fr));
+}
+</style>
+    </head>
+    <body>
+        <!-- Con pocos elementos, auto-fit estira las columnas para llenar la fila y auto-fill deja huecos. -->
+        <p class="nota">Abre el ejemplo y cambia el ancho de la ventana para ver el cambio.</p>
+        <h3>auto-fit</h3>
+        <div class="rejilla fit">
+            <article class="tarjeta">
+                <h2>Tarjeta 1</h2>
+                <p>Texto breve de ejemplo.</p>
+            </article>
+            <article class="tarjeta">
+                <h2>Tarjeta 2</h2>
+                <p>Texto breve de ejemplo.</p>
+            </article>
+        </div>
+        <h3>auto-fill</h3>
+        <div class="rejilla fill">
+            <article class="tarjeta">
+                <h2>Tarjeta 1</h2>
+                <p>Texto breve de ejemplo.</p>
+            </article>
+            <article class="tarjeta">
+                <h2>Tarjeta 2</h2>
+                <p>Texto breve de ejemplo.</p>
+            </article>
+        </div>
+    </body>
+</html>

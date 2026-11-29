@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Desplegable · árbol de carpetas</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f1f5f9;
+    color: #1e293b;
+    min-height: 340px;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.arbol {
+    max-width: 320px;
+    padding: 14px;
+    background: white;
+    border-radius: 10px;
+    font-family: monospace;
+    font-size: 15px;
+}
+
+.arbol details details, .arbol details p {
+    margin-left: 20px;
+}
+
+.arbol summary {
+    cursor: pointer;
+    padding: 3px 0;
+}
+
+.arbol p {
+    margin: 3px 0 3px 20px;
+}
+</style>
+    </head>
+    <body>
+        <!-- details dentro de details crean un árbol que se despliega por niveles, como un explorador de archivos. -->
+        <div class="arbol">
+            <details open>
+                <summary>📁 proyecto</summary>
+                <details>
+                    <summary>📁 css</summary>
+                    <p>📄 estilo.css</p>
+                </details>
+                <details>
+                    <summary>📁 imagenes</summary>
+                    <p>🖼 logo.svg</p>
+                    <p>🖼 portada.svg</p>
+                </details>
+                <p>📄 index.html</p>
+            </details>
+        </div>
+    </body>
+</html>

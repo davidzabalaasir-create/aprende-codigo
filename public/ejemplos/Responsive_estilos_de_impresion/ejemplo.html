@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Responsive · estilos de impresión</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.menu {
+    padding: 12px;
+    background: #1e293b;
+    color: white;
+    border-radius: 8px;
+}
+
+article {
+    margin-top: 14px;
+    padding: 20px;
+    background: #dbeafe;
+    border-radius: 12px;
+}
+
+@media print {
+    .menu {
+        display: none;
+    }
+
+    body, article {
+        background: white;
+        color: black;
+    }
+
+    a::after {
+        content: " (" attr(href) ")";
+    }
+}
+</style>
+    </head>
+    <body>
+        <!-- @media print cambia la página al imprimir: oculta el menú y quita los fondos. Pulsa Ctrl+P para verlo. -->
+        <nav class="menu">Menú · Inicio · Cursos</nav>
+        <article>
+            <h1>Apuntes de CSS</h1>
+            <p>Al imprimir desaparece el menú y el texto queda en negro sobre blanco.</p>
+            <p>Fuente: <a href="#">apuntes de clase</a></p>
+        </article>
+    </body>
+</html>

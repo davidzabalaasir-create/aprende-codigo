@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Responsive · lista de productos</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(160px,1fr));
+    gap: 14px;
+}
+
+.producto {
+    padding: 12px;
+    background: white;
+    border-radius: 12px;
+    display: grid;
+    gap: 6px;
+}
+
+.producto img {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.producto h3, .producto p {
+    margin: 0;
+}
+
+.producto a {
+    padding: 8px;
+    text-align: center;
+    background: #16a34a;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+}
+</style>
+    </head>
+    <body>
+        <!-- Rejilla de productos con auto-fill: cada tarjeta tiene imagen cuadrada, nombre, precio y botón. -->
+        <p class="nota">Abre el ejemplo y cambia el ancho de la ventana para ver el cambio.</p>
+        <div class="productos">
+            <article class="producto">
+                <img src="imagen.svg" alt="Mochila">
+                <h3>Mochila</h3>
+                <p>18 €</p>
+                <a href="#">Ver</a>
+            </article>
+            <article class="producto">
+                <img src="imagen.svg" alt="Estuche">
+                <h3>Estuche</h3>
+                <p>6 €</p>
+                <a href="#">Ver</a>
+            </article>
+            <article class="producto">
+                <img src="imagen.svg" alt="Cuaderno">
+                <h3>Cuaderno</h3>
+                <p>3 €</p>
+                <a href="#">Ver</a>
+            </article>
+            <article class="producto">
+                <img src="imagen.svg" alt="Agenda">
+                <h3>Agenda</h3>
+                <p>9 €</p>
+                <a href="#">Ver</a>
+            </article>
+        </div>
+    </body>
+</html>

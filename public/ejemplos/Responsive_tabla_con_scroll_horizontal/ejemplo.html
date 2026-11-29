@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Responsive · tabla con scroll horizontal</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    min-width: 480px;
+    background: white;
+}
+
+th, td {
+    padding: 10px 12px;
+    border-bottom: 1px solid #e2e8f0;
+    text-align: left;
+}
+
+th {
+    background: #1e293b;
+    color: white;
+}
+
+.desliza {
+    overflow-x: auto;
+    max-width: 100%;
+    border-radius: 10px;
+    border: 1px solid #cbd5e1;
+}
+</style>
+    </head>
+    <body>
+        <!-- Un contenedor con overflow-x: auto deja deslizar la tabla en el móvil en lugar de romper la página. -->
+        <p class="nota">Abre el ejemplo y cambia el ancho de la ventana para ver el cambio.</p>
+        <div class="desliza">
+            <table>
+                <thead>
+                    <tr><th>Curso</th><th>Horas</th><th>Nivel</th><th>Precio</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td data-titulo="Curso">HTML</td><td data-titulo="Horas">20</td><td data-titulo="Nivel">Inicial</td><td data-titulo="Precio">60 €</td></tr>
+                    <tr><td data-titulo="Curso">CSS</td><td data-titulo="Horas">30</td><td data-titulo="Nivel">Medio</td><td data-titulo="Precio">90 €</td></tr>
+                    <tr><td data-titulo="Curso">Grid</td><td data-titulo="Horas">10</td><td data-titulo="Nivel">Avanzado</td><td data-titulo="Precio">40 €</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </body>
+</html>

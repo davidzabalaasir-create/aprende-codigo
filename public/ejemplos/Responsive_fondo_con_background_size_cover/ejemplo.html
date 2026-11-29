@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Responsive · fondo con background-size cover</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.portada {
+    min-height: 220px;
+    display: grid;
+    place-items: center;
+    background: url(imagen.svg) center / cover;
+    border-radius: 14px;
+}
+
+.portada h1 {
+    margin: 0;
+    padding: 8px 16px;
+    background: rgba(255,255,255,.85);
+    border-radius: 8px;
+}
+</style>
+    </head>
+    <body>
+        <!-- background-size: cover hace que la imagen de fondo cubra la cabecera a cualquier ancho. -->
+        <p class="nota">Abre el ejemplo y cambia el ancho de la ventana para ver el cambio.</p>
+        <header class="portada">
+            <h1>Escapada a la montaña</h1>
+        </header>
+    </body>
+</html>

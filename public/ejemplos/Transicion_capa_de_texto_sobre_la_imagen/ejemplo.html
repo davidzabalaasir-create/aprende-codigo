@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Transición · capa de texto sobre la imagen</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.foto {
+    position: relative;
+    width: 320px;
+    margin: 0;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.foto img {
+    display: block;
+    width: 100%;
+}
+
+.foto figcaption {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    background: rgba(15,23,42,.6);
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    opacity: 0;
+    transition: opacity .4s ease;
+}
+
+.foto:hover figcaption {
+    opacity: 1;
+}
+</style>
+    </head>
+    <body>
+        <!-- Una capa absoluta con opacity: 0 aparece encima de la imagen al pasar el ratón. -->
+        <figure class="foto">
+            <img src="imagen.svg" alt="Paisaje de montañas">
+            <figcaption>Montañas al amanecer</figcaption>
+        </figure>
+    </body>
+</html>

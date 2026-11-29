@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Animación · carrusel de imágenes</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.carrusel {
+    width: 100%;
+    max-width: 360px;
+    overflow: hidden;
+    border-radius: 14px;
+}
+
+.pista {
+    display: flex;
+    width: 300%;
+    animation: carrusel 9s ease-in-out infinite;
+}
+
+.pista img {
+    width: 33.333%;
+    display: block;
+}
+
+.sepia {
+    filter: sepia(.8);
+}
+
+.gris {
+    filter: grayscale(1);
+}
+
+@keyframes carrusel {
+    0%, 28% {
+        transform: translateX(0);
+    }
+
+    33%, 61% {
+        transform: translateX(-33.333%);
+    }
+
+    66%, 95% {
+        transform: translateX(-66.666%);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+    }
+}
+</style>
+    </head>
+    <body>
+        <!-- Una fila de tres imágenes se desplaza con translateX y se detiene en cada una con porcentajes repetidos. -->
+        <div class="carrusel">
+            <div class="pista">
+                <img src="imagen.svg" alt="Paisaje 1">
+                <img src="imagen.svg" alt="Paisaje 2" class="sepia">
+                <img src="imagen.svg" alt="Paisaje 3" class="gris">
+            </div>
+        </div>
+    </body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Responsive · max-width en lugar de width</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.caja {
+    padding: 20px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.fija {
+    width: 600px;
+    background: #fee2e2;
+}
+
+.flexible {
+    max-width: 600px;
+    background: #dcfce7;
+}
+</style>
+    </head>
+    <body>
+        <!-- width: 600px se sale en pantallas pequeñas; max-width: 600px se adapta. Compara las dos cajas al estrechar. -->
+        <p class="nota">Abre el ejemplo y cambia el ancho de la ventana para ver el cambio.</p>
+        <div class="caja fija">width: 600px</div>
+        <div class="caja flexible">max-width: 600px</div>
+    </body>
+</html>

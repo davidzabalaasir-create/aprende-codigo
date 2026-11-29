@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Responsive · botones a todo el ancho en el móvil</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.acciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.acciones button {
+    flex: 1 1 100%;
+    padding: 12px 20px;
+    font: inherit;
+    border-radius: 8px;
+    border: 0;
+}
+
+.pri {
+    background: #2563eb;
+    color: white;
+}
+
+.sec {
+    background: #e2e8f0;
+}
+
+@media (min-width:600px) {
+    .acciones {
+        justify-content: flex-end;
+    }
+
+    .acciones button {
+        flex: 0 0 auto;
+    }
+}
+</style>
+    </head>
+    <body>
+        <!-- En pantallas pequeñas cada botón ocupa toda la fila (flex: 1 1 100%); en grandes van juntos a la derecha. -->
+        <p class="nota">Abre el ejemplo y cambia el ancho de la ventana para ver el cambio.</p>
+        <div class="acciones">
+            <button class="sec" type="button">Cancelar</button>
+            <button class="pri" type="button">Aceptar</button>
+        </div>
+    </body>
+</html>

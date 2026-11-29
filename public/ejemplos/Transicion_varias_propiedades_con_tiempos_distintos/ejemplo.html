@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Transición · varias propiedades con tiempos distintos</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.caja {
+    width: 180px;
+    padding: 24px;
+    background: #2563eb;
+    color: white;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.caja {
+    transition: background-color .3s ease,transform .5s ease .3s,border-radius .5s ease .8s;
+}
+
+.caja:hover {
+    background: #16a34a;
+    transform: scale(1.15);
+    border-radius: 50px;
+}
+</style>
+    </head>
+    <body>
+        <!-- Se separan con comas: cada propiedad tiene su propia duración, curva y retardo. -->
+        <p class="nota">Fíjate: primero cambia el color, después el tamaño y al final el giro.</p>
+        <div class="caja">Por turnos</div>
+    </body>
+</html>

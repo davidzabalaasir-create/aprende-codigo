@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Responsive · text-wrap pretty</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+p {
+    max-width: 330px;
+    padding: 10px;
+    background: white;
+    border-radius: 8px;
+}
+
+.normal {
+    border-left: 4px solid #94a3b8;
+}
+
+.bonito {
+    text-wrap: pretty;
+    border-left: 4px solid #16a34a;
+}
+</style>
+    </head>
+    <body>
+        <!-- text-wrap: pretty evita que la última línea de un párrafo quede con una sola palabra. -->
+        <p class="normal">Este párrafo de ejemplo tiene una longitud pensada para que la última línea pueda quedar con una palabra.</p>
+        <p class="bonito">Este párrafo de ejemplo tiene una longitud pensada para que la última línea pueda quedar con una palabra.</p>
+    </body>
+</html>

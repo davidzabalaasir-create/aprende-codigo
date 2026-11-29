@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Transición · icono de menú que se convierte en X</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.oculto {
+    position: absolute;
+    opacity: 0;
+}
+
+.hamburguesa {
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 44px;
+    height: 34px;
+    padding: 4px;
+    cursor: pointer;
+}
+
+.hamburguesa span {
+    height: 4px;
+    background: #0f172a;
+    border-radius: 2px;
+    transition: transform .3s ease,opacity .3s ease;
+}
+
+#menu:checked + .hamburguesa span:nth-child(1) {
+    transform: translateY(11px) rotate(45deg);
+}
+
+#menu:checked + .hamburguesa span:nth-child(2) {
+    opacity: 0;
+}
+
+#menu:checked + .hamburguesa span:nth-child(3) {
+    transform: translateY(-11px) rotate(-45deg);
+}
+
+#menu:focus-visible + .hamburguesa {
+    outline: 3px solid #2563eb;
+}
+</style>
+    </head>
+    <body>
+        <!-- Tres barras; al marcar la casilla oculta, la primera y la tercera giran 45° y la del centro desaparece. -->
+        <p class="nota">Haz clic en el icono.</p>
+        <input type="checkbox" id="menu" class="oculto">
+        <label for="menu" class="hamburguesa" aria-label="Abrir menú">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+    </body>
+</html>

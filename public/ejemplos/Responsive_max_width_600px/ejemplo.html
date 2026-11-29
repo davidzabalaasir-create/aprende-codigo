@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Responsive · max-width 600px</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.estado {
+    padding: 18px;
+    border-radius: 12px;
+    background: #fee2e2;
+    color: #991b1b;
+    font-weight: bold;
+    text-align: center;
+}
+
+.estado::after {
+    content: "Más de 600px";
+}
+
+@media (max-width: 600px) {
+    .estado {
+        background: #dbeafe;
+        color: #1e40af;
+    }
+
+    .estado::after {
+        content: "Hasta 600px";
+    }
+}
+</style>
+    </head>
+    <body>
+        <!-- @media (max-width: 600px) aplica los estilos solo hasta 600px: es el enfoque «escritorio primero». -->
+        <p class="nota">Abre el ejemplo y cambia el ancho de la ventana para ver el cambio.</p>
+        <div class="estado"></div>
+    </body>
+</html>

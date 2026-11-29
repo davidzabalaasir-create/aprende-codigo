@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Responsive · espaciado por pantalla</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.seccion {
+    padding: 12px;
+    background: white;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+}
+
+@media (min-width:600px) {
+    .seccion {
+        padding: 32px;
+    }
+}
+
+@media (min-width:900px) {
+    .seccion {
+        padding: 56px;
+    }
+}
+</style>
+    </head>
+    <body>
+        <!-- Menos margen y relleno en el móvil para aprovechar el espacio; más en pantallas grandes. -->
+        <p class="nota">Abre el ejemplo y cambia el ancho de la ventana para ver el cambio.</p>
+        <section class="seccion">
+            <h2>Sección</h2>
+            <p>El relleno de esta caja aumenta con el ancho de la ventana.</p>
+        </section>
+    </body>
+</html>

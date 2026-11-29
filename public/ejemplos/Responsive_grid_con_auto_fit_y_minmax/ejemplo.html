@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Responsive · grid con auto-fit y minmax</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.tarjeta {
+    padding: 16px;
+    background: white;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+}
+
+.tarjeta h2 {
+    margin: 0 0 4px;
+    font-size: 18px;
+}
+
+.tarjeta p {
+    margin: 0;
+    color: #64748b;
+}
+
+.rejilla {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(180px,1fr));
+    gap: 12px;
+}
+</style>
+    </head>
+    <body>
+        <!-- repeat(auto-fit, minmax(180px, 1fr)) crea tantas columnas como quepan sin media queries. -->
+        <p class="nota">Abre el ejemplo y cambia el ancho de la ventana para ver el cambio.</p>
+        <div class="rejilla">
+            <article class="tarjeta">
+                <h2>Tarjeta 1</h2>
+                <p>Texto breve de ejemplo.</p>
+            </article>
+            <article class="tarjeta">
+                <h2>Tarjeta 2</h2>
+                <p>Texto breve de ejemplo.</p>
+            </article>
+            <article class="tarjeta">
+                <h2>Tarjeta 3</h2>
+                <p>Texto breve de ejemplo.</p>
+            </article>
+            <article class="tarjeta">
+                <h2>Tarjeta 4</h2>
+                <p>Texto breve de ejemplo.</p>
+            </article>
+            <article class="tarjeta">
+                <h2>Tarjeta 5</h2>
+                <p>Texto breve de ejemplo.</p>
+            </article>
+            <article class="tarjeta">
+                <h2>Tarjeta 6</h2>
+                <p>Texto breve de ejemplo.</p>
+            </article>
+        </div>
+    </body>
+</html>

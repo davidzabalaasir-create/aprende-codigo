@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Responsive · tarjeta horizontal o vertical</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.redimensionable {
+    resize: horizontal;
+    overflow: auto;
+    width: 520px;
+    min-width: 200px;
+    max-width: 100%;
+    padding: 10px;
+    border: 2px dashed #94a3b8;
+    border-radius: 12px;
+}
+
+.envoltorio {
+    container-type: inline-size;
+}
+
+.ficha {
+    display: grid;
+    gap: 12px;
+    background: white;
+    border-radius: 12px;
+    padding: 12px;
+}
+
+.ficha img {
+    width: 100%;
+    aspect-ratio: 16/9;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.ficha h2 {
+    margin: 0;
+}
+
+@container (min-width: 420px) {
+    .ficha {
+        grid-template-columns: 160px 1fr;
+        align-items: center;
+    }
+
+    .ficha img {
+        aspect-ratio: 1;
+    }
+}
+</style>
+    </head>
+    <body>
+        <!-- La misma tarjeta pone la imagen encima si su contenedor es estrecho y al lado si es ancho. -->
+        <p class="nota">Arrastra la esquina inferior derecha del recuadro para cambiar su ancho.</p>
+        <div class="redimensionable">
+            <div class="envoltorio">
+                <article class="ficha">
+                    <img src="imagen.svg" alt="Paisaje de montañas">
+                    <div>
+                        <h2>Ruta del río</h2>
+                        <p>Paseo de 8 km junto al agua, apto para familias.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </body>
+</html>

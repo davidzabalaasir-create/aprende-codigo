@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Responsive · página con barra lateral</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.pagina {
+    display: grid;
+    gap: 16px;
+}
+
+.pagina > * {
+    padding: 20px;
+    background: white;
+    border-radius: 12px;
+}
+
+.pagina h2 {
+    margin-top: 0;
+}
+
+@media (min-width:800px) {
+    .pagina {
+        grid-template-columns: 1fr 280px;
+    }
+}
+</style>
+    </head>
+    <body>
+        <!-- Grid de una columna en el móvil y de 1fr y 280px desde 800px, con la barra lateral a la derecha. -->
+        <p class="nota">Abre el ejemplo y cambia el ancho de la ventana para ver el cambio.</p>
+        <div class="pagina">
+            <main><h2>Artículo</h2><p>Texto principal del artículo.</p></main>
+            <aside><h2>Relacionados</h2><p>Enlaces y avisos.</p></aside>
+        </div>
+    </body>
+</html>

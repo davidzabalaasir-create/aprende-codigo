@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Responsive · container query frente a media query</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.dos {
+    display: flex;
+    gap: 12px;
+}
+
+.col {
+    flex: 2;
+}
+
+.estrecha {
+    flex: 1;
+}
+
+.envoltorio {
+    container-type: inline-size;
+}
+
+.estado {
+    padding: 18px;
+    border-radius: 12px;
+    background: #fee2e2;
+    color: #991b1b;
+    font-weight: bold;
+    text-align: center;
+}
+
+.estado::after {
+    content: "Columna estrecha";
+}
+
+@container (min-width: 300px) {
+    .estado {
+        background: #dcfce7;
+        color: #166534;
+    }
+
+    .estado::after {
+        content: "Columna ancha";
+    }
+}
+</style>
+    </head>
+    <body>
+        <!-- Dos tarjetas iguales en columnas de distinto ancho: la container query las adapta a cada columna. -->
+        <div class="dos">
+            <div class="col estrecha"><div class="envoltorio"><div class="estado"></div></div></div>
+            <div class="col"><div class="envoltorio"><div class="estado"></div></div></div>
+        </div>
+    </body>
+</html>

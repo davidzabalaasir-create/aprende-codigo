@@ -1,20 +1,26 @@
 {
-  "total": 400,
+  "total": 1000,
   "categories": [
+    "Animaciones",
     "Cajas y medidas",
     "Desbordamiento",
     "Display",
     "Flexbox",
+    "Flexbox avanzado y CSS Grid",
+    "Formularios",
     "Formularios extra",
     "Hover · casos prácticos",
     "Hover · efectos",
     "HTML básico",
     "Imágenes y fondos",
+    "Menús desplegables",
     "Menús y enlaces",
     "Páginas completas",
     "Posición y capas",
+    "Responsive",
     "Selectores",
     "Tablas y horarios",
-    "Texto y tipografía"
+    "Texto y tipografía",
+    "Transiciones"
   ]
 }

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Transición · distinta al entrar y al salir</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.caja {
+    width: 180px;
+    padding: 24px;
+    background: #2563eb;
+    color: white;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.caja {
+    transition: transform 1.5s ease;
+}
+
+.caja:hover {
+    transform: translateX(120px);
+    transition: transform .2s ease;
+}
+</style>
+    </head>
+    <body>
+        <!-- La transición escrita en :hover se usa al entrar; la del estado normal, al salir. Aquí entra rápido y sale despacio. -->
+        <p class="nota">Entra y sal con el ratón.</p>
+        <div class="caja">Entrada 0,2 s · salida 1,5 s</div>
+    </body>
+</html>

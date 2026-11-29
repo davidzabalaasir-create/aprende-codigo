@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Desplegable · details sin marcador</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f1f5f9;
+    color: #1e293b;
+    min-height: 340px;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.caja {
+    max-width: 440px;
+    background: white;
+    border-radius: 10px;
+    border: 1px solid #cbd5e1;
+    overflow: hidden;
+}
+
+details {
+    border-bottom: 1px solid #e2e8f0;
+}
+
+details:last-child {
+    border-bottom: 0;
+}
+
+summary {
+    padding: 14px 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+details p {
+    margin: 0;
+    padding: 0 16px 14px;
+    color: #475569;
+}
+
+summary {
+    list-style: none;
+}
+
+summary::-webkit-details-marker {
+    display: none;
+}
+</style>
+    </head>
+    <body>
+        <!-- list-style: none en summary (y ::-webkit-details-marker para Safari) quita el triángulo por defecto. -->
+        <div class="caja">
+            <details>
+                <summary>¿Necesito instalar algo?</summary>
+                <p>No, basta con un navegador y un editor de texto.</p>
+            </details>
+            <details>
+                <summary>¿Cuánto dura el curso?</summary>
+                <p>Diez semanas, con dos clases por semana.</p>
+            </details>
+            <details>
+                <summary>¿Hay certificado?</summary>
+                <p>Sí, al entregar el proyecto final.</p>
+            </details>
+        </div>
+    </body>
+</html>

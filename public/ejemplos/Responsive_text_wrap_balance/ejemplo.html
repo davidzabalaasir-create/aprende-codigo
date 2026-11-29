@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Responsive · text-wrap balance</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+h2 {
+    max-width: 520px;
+    padding: 10px;
+    background: white;
+    border-radius: 8px;
+}
+
+.normal {
+    border-left: 4px solid #94a3b8;
+}
+
+.balance {
+    text-wrap: balance;
+    border-left: 4px solid #16a34a;
+}
+</style>
+    </head>
+    <body>
+        <!-- text-wrap: balance reparte el texto de los títulos en líneas de longitud parecida. -->
+        <p class="nota">Abre el ejemplo y cambia el ancho de la ventana para ver el cambio.</p>
+        <h2 class="normal">Un título bastante largo que se parte en dos líneas desiguales</h2>
+        <h2 class="balance">Un título bastante largo que se parte en dos líneas desiguales</h2>
+    </body>
+</html>

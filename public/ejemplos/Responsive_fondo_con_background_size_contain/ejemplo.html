@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Responsive · fondo con background-size contain</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.fondo {
+    height: 220px;
+    background: #e2e8f0 url(imagen.svg) center / contain no-repeat;
+    border-radius: 14px;
+}
+</style>
+    </head>
+    <body>
+        <!-- background-size: contain muestra la imagen de fondo entera; puede sobrar espacio a los lados. -->
+        <div class="fondo"></div>
+    </body>
+</html>

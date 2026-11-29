@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Responsive · galería que se adapta</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(110px,1fr));
+    gap: 8px;
+}
+
+.galeria img {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+}
+</style>
+    </head>
+    <body>
+        <!-- Las fotos se reparten con auto-fill y aspect-ratio 1, así siempre son cuadradas. -->
+        <p class="nota">Abre el ejemplo y cambia el ancho de la ventana para ver el cambio.</p>
+        <div class="galeria">
+            <img src="imagen.svg" alt="Foto 1">
+            <img src="imagen.svg" alt="Foto 2">
+            <img src="imagen.svg" alt="Foto 3">
+            <img src="imagen.svg" alt="Foto 4">
+            <img src="imagen.svg" alt="Foto 5">
+            <img src="imagen.svg" alt="Foto 6">
+            <img src="imagen.svg" alt="Foto 7">
+            <img src="imagen.svg" alt="Foto 8">
+        </div>
+    </body>
+</html>

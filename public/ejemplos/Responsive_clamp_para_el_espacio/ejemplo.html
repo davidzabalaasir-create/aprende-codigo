@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Responsive · clamp para el espacio</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.seccion {
+    padding: clamp(12px,4vw,48px);
+    background: #fde68a;
+    border-radius: 12px;
+}
+</style>
+    </head>
+    <body>
+        <!-- padding: clamp(12px, 4vw, 48px) da un relleno que se adapta sin media queries. -->
+        <p class="nota">Abre el ejemplo y cambia el ancho de la ventana para ver el cambio.</p>
+        <section class="seccion">Relleno fluido entre 12px y 48px</section>
+    </body>
+</html>

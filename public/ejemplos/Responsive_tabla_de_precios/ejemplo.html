@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Responsive · tabla de precios</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.precios {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+    gap: 14px;
+}
+
+.plan {
+    padding: 20px;
+    background: white;
+    border: 2px solid #e2e8f0;
+    border-radius: 14px;
+    text-align: center;
+}
+
+.plan h2 {
+    margin: 0;
+}
+
+.cifra {
+    font-size: 32px;
+    font-weight: bold;
+    margin: 8px 0;
+}
+
+.destacado {
+    border-color: #2563eb;
+    box-shadow: 0 10px 24px rgba(37,99,235,.15);
+}
+</style>
+    </head>
+    <body>
+        <!-- Tres planes en columnas con auto-fit; en el móvil se apilan. El destacado tiene borde de color. -->
+        <p class="nota">Abre el ejemplo y cambia el ancho de la ventana para ver el cambio.</p>
+        <div class="precios">
+            <section class="plan"><h2>Básico</h2><p class="cifra">0 €</p><p>Acceso a apuntes</p></section>
+            <section class="plan destacado"><h2>Estudiante</h2><p class="cifra">5 €</p><p>Apuntes y ejercicios</p></section>
+            <section class="plan"><h2>Centro</h2><p class="cifra">30 €</p><p>Para toda la clase</p></section>
+        </div>
+    </body>
+</html>

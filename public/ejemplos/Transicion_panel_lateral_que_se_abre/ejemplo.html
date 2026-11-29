@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Transición · panel lateral que se abre</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.boton {
+    display: inline-block;
+    padding: 14px 26px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-decoration: none;
+    border: 0;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.oculto {
+    position: absolute;
+    opacity: 0;
+}
+
+.boton {
+    background: #0f172a;
+    color: white;
+}
+
+.panel {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 240px;
+    padding: 20px;
+    background: #1e293b;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    transform: translateX(-100%);
+    transition: transform .35s ease;
+    box-shadow: 4px 0 20px rgba(0,0,0,.3);
+}
+
+.panel a {
+    color: white;
+    text-decoration: none;
+}
+
+.cerrar {
+    color: #fca5a5;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#abrir:checked ~ .panel {
+    transform: translateX(0);
+}
+</style>
+    </head>
+    <body>
+        <!-- El panel está fuera de la pantalla con translateX(-100%) y entra al marcar la casilla del botón. -->
+        <input type="checkbox" id="abrir" class="oculto">
+        <label for="abrir" class="boton">☰ Abrir panel</label>
+        <aside class="panel">
+            <label for="abrir" class="cerrar">✕ Cerrar</label>
+            <a href="#">Perfil</a>
+            <a href="#">Ajustes</a>
+            <a href="#">Salir</a>
+        </aside>
+    </body>
+</html>

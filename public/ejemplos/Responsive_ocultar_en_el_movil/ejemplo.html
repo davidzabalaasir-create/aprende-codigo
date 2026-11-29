@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Responsive · ocultar en el móvil</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.pagina {
+    display: flex;
+    gap: 12px;
+}
+
+main, aside {
+    padding: 24px;
+    border-radius: 12px;
+}
+
+main {
+    flex: 1;
+    background: #dbeafe;
+}
+
+aside {
+    width: 220px;
+    background: #fde68a;
+}
+
+@media (max-width:600px) {
+    .lateral {
+        display: none;
+    }
+}
+</style>
+    </head>
+    <body>
+        <!-- display: none dentro de @media (max-width: 600px) esconde la barra lateral en pantallas pequeñas. -->
+        <p class="nota">Abre el ejemplo y cambia el ancho de la ventana para ver el cambio.</p>
+        <div class="pagina">
+            <main>Contenido principal</main>
+            <aside class="lateral">Barra lateral (se oculta en el móvil)</aside>
+        </div>
+    </body>
+</html>

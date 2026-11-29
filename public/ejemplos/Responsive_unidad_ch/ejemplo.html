@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Responsive · unidad ch</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.texto {
+    max-width: 60ch;
+    padding: 16px;
+    background: white;
+    border-left: 4px solid #2563eb;
+}
+</style>
+    </head>
+    <body>
+        <!-- max-width: 60ch limita la línea a unos 60 caracteres, una longitud cómoda para leer. -->
+        <p class="texto">Las líneas demasiado largas cansan la vista porque cuesta encontrar el principio de la siguiente. Con max-width en unidades ch el párrafo nunca pasa de unos sesenta caracteres por línea, aunque la ventana sea muy ancha.</p>
+    </body>
+</html>

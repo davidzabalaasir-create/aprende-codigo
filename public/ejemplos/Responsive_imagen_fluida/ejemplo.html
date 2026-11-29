@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Responsive · imagen fluida</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.columna {
+    max-width: 500px;
+    padding: 10px;
+    background: white;
+    border: 1px solid #cbd5e1;
+}
+
+.fluida {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+</style>
+    </head>
+    <body>
+        <!-- max-width: 100% y height: auto evitan que la imagen se salga de su caja en pantallas pequeñas. -->
+        <p class="nota">Abre el ejemplo y cambia el ancho de la ventana para ver el cambio.</p>
+        <div class="columna">
+            <img class="fluida" src="imagen.svg" alt="Paisaje de montañas">
+        </div>
+    </body>
+</html>

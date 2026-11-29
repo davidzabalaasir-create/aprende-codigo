@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Desplegable · alineado a la derecha</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f1f5f9;
+    color: #1e293b;
+    min-height: 340px;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.barra {
+    background: #1e293b;
+    border-radius: 10px;
+}
+
+.menu {
+    list-style: none;
+    margin: 0;
+    padding: 0 8px;
+    display: flex;
+}
+
+.menu > li {
+    position: relative;
+}
+
+.menu a {
+    display: block;
+    padding: 14px 18px;
+    color: white;
+    text-decoration: none;
+}
+
+.menu > li > a:hover, .menu > li:focus-within > a {
+    background: #334155;
+}
+
+.submenu {
+    list-style: none;
+    margin: 0;
+    padding: 6px 0;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 190px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 10px 24px rgba(15,23,42,.18);
+    z-index: 10;
+}
+
+.submenu a {
+    color: #1e293b;
+    padding: 10px 16px;
+}
+
+.submenu a:hover, .submenu a:focus {
+    background: #eff6ff;
+    color: #1d4ed8;
+}
+
+.submenu {
+    display: none;
+}
+
+.desplegable:hover > .submenu, .desplegable:focus-within > .submenu {
+    display: block;
+}
+
+.menu {
+    justify-content: flex-start;
+}
+
+.empuja {
+    margin-right: auto;
+}
+
+.submenu {
+    left: auto;
+    right: 0;
+}
+</style>
+    </head>
+    <body>
+        <!-- right: 0 en lugar de left: 0 alinea el submenú con el borde derecho de su opción; útil en el último elemento. -->
+        <p class="nota">Pasa el ratón por «Cuenta» o llega con la tecla Tab.</p>
+        <nav class="barra">
+            <ul class="menu">
+                <li><a href="#">Inicio</a></li>
+                <li class="empuja"><a href="#">Ayuda</a></li>
+                <li class="desplegable">
+                    <a href="#">Cuenta ▾</a>
+                    <ul class="submenu">
+                        <li><a href="#">Mi perfil</a></li>
+                        <li><a href="#">Pedidos</a></li>
+                        <li><a href="#">Cerrar sesión</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </body>
+</html>

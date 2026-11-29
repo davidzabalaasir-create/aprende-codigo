@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Transición de background-position</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.caja {
+    width: 180px;
+    padding: 24px;
+    background: #2563eb;
+    color: white;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.caja {
+    background: linear-gradient(90deg,#2563eb 50%,#f59e0b 50%);
+    background-size: 200% 100%;
+    background-position: 0 0;
+    transition: background-position .5s ease;
+}
+
+.caja:hover {
+    background-position: -100% 0;
+}
+</style>
+    </head>
+    <body>
+        <!-- transition: background-position .5s ease. Un degradado al doble de ancho se desplaza y cambia el color. -->
+        <p class="nota">Pasa el ratón por la caja.</p>
+        <div class="caja">Pasa por aquí</div>
+    </body>
+</html>

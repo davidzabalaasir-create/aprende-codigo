@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Responsive · flex-basis con mínimo</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.fila {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.bloque {
+    flex: 1 1 250px;
+    min-width: 0;
+    padding: 20px;
+    background: #dbeafe;
+    border-radius: 10px;
+}
+</style>
+    </head>
+    <body>
+        <!-- flex: 1 1 250px con min-width: 0 reparte el ancho y deja que el texto largo se ajuste. -->
+        <p class="nota">Abre el ejemplo y cambia el ancho de la ventana para ver el cambio.</p>
+        <div class="fila">
+            <div class="bloque">Un texto largo que debe partirse en varias líneas sin desbordar.</div>
+            <div class="bloque">Otro bloque.</div>
+        </div>
+    </body>
+</html>

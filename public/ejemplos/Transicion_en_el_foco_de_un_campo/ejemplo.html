@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Transición · en el foco de un campo</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.campo {
+    display: grid;
+    gap: 6px;
+    width: 320px;
+    font-weight: bold;
+}
+
+.campo input {
+    padding: 12px;
+    font-size: 15px;
+    border: 2px solid #cbd5e1;
+    border-radius: 8px;
+    transition: border-color .25s,box-shadow .25s;
+}
+
+.campo input:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 4px rgba(37,99,235,.2);
+}
+</style>
+    </head>
+    <body>
+        <!-- Al hacer clic en el campo, :focus cambia borde y sombra con una transición suave. -->
+        <label class="campo">Correo electrónico
+            <input type="email" placeholder="nombre@ejemplo.com">
+        </label>
+    </body>
+</html>

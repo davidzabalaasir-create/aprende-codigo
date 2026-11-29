@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Transición · transition all</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.caja {
+    width: 180px;
+    padding: 24px;
+    background: #2563eb;
+    color: white;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.caja {
+    transition: all .4s ease;
+}
+
+.caja:hover {
+    background: #7c3aed;
+    border-radius: 40px;
+    transform: scale(1.1);
+    letter-spacing: 2px;
+}
+</style>
+    </head>
+    <body>
+        <!-- transition: all .4s anima todas las propiedades que cambian. Es cómodo, pero conviene indicar solo las necesarias. -->
+        <p class="nota">Pasa el ratón por la caja.</p>
+        <div class="caja">Cambian varias cosas</div>
+    </body>
+</html>

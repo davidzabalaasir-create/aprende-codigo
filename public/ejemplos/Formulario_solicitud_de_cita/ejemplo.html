@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Formulario · solicitud de cita</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+.formulario {
+    max-width: 440px;
+    padding: 24px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.12);
+}
+
+.campo {
+    display: grid;
+    grid-template-columns: minmax(0,1fr);
+    gap: 6px;
+    margin-bottom: 16px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, select, textarea, button {
+    font: inherit;
+}
+
+.control {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #94a3b8;
+    border-radius: 8px;
+    background: white;
+    color: #1e293b;
+}
+
+.ayuda {
+    margin: 0;
+    font-size: 13px;
+    color: #64748b;
+    font-weight: normal;
+}
+
+.enviar {
+    padding: 12px 22px;
+    border: 0;
+    border-radius: 8px;
+    background: #2563eb;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+}
+
+input[type=file] {
+    max-width: 100%;
+}
+
+.franjas {
+    display: flex;
+    gap: 8px;
+    border: 0;
+    padding: 0;
+    margin: 0 0 16px;
+}
+
+.franjas legend {
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.franjas input {
+    position: absolute;
+    opacity: 0;
+}
+
+.franjas span {
+    display: block;
+    padding: 8px 14px;
+    border: 2px solid #cbd5e1;
+    border-radius: 8px;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+.franjas input:checked + span {
+    border-color: #2563eb;
+    background: #eff6ff;
+    color: #1d4ed8;
+    font-weight: bold;
+}
+
+.franjas input:focus-visible + span {
+    outline: 3px solid #f59e0b;
+}
+</style>
+    </head>
+    <body>
+        <!-- Formulario de cita con motivo, fecha, franja horaria en radios con aspecto de botones y observaciones. -->
+        <form class="formulario" action="#">
+            <div class="campo">
+                <label for="sm">Motivo</label>
+                <select class="control" id="sm" name="motivo"><option>Revisión</option><option>Consulta</option><option>Otro</option></select>
+            </div>
+            <div class="campo">
+                <label for="sf">Fecha</label>
+                <input class="control" id="sf" name="fecha" type="date">
+            </div>
+            <fieldset class="franjas">
+                <legend>Franja</legend>
+                <label><input type="radio" name="franja" value="9" checked><span>9:00</span></label>
+                <label><input type="radio" name="franja" value="11"><span>11:00</span></label>
+                <label><input type="radio" name="franja" value="16"><span>16:00</span></label>
+            </fieldset>
+            <button class="enviar" type="submit">Pedir cita</button>
+        </form>
+    </body>
+</html>

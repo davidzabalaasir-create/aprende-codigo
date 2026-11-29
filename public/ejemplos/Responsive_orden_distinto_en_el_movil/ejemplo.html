@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Responsive · orden distinto en el móvil</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.ficha {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.ficha section {
+    padding: 20px;
+    border-radius: 10px;
+    background: white;
+    border: 1px solid #cbd5e1;
+}
+
+.ficha .compra {
+    background: #dcfce7;
+    order: -1;
+}
+
+@media (min-width:700px) {
+    .ficha {
+        flex-direction: row;
+    }
+
+    .ficha section {
+        flex: 1;
+    }
+
+    .ficha .compra {
+        order: 0;
+    }
+}
+</style>
+    </head>
+    <body>
+        <!-- order cambia la posición visual: en el móvil el bloque de compra sube arriba del todo. -->
+        <p class="nota">Abre el ejemplo y cambia el ancho de la ventana para ver el cambio.</p>
+        <div class="ficha">
+            <section class="fotos">Fotos del producto</section>
+            <section class="texto">Descripción</section>
+            <section class="compra">Precio y botón de compra</section>
+        </div>
+    </body>
+</html>

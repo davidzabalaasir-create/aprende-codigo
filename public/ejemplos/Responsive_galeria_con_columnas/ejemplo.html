@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Responsive · galería con columnas</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.mural {
+    columns: 200px;
+    column-gap: 10px;
+}
+
+.mural img {
+    width: 100%;
+    margin-bottom: 10px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+}
+
+.alta {
+    aspect-ratio: 3 / 4;
+}
+
+.baja {
+    aspect-ratio: 4 / 3;
+}
+</style>
+    </head>
+    <body>
+        <!-- columns: 200px reparte las fotos en tantas columnas de unos 200px como quepan, como un mural. -->
+        <p class="nota">Abre el ejemplo y cambia el ancho de la ventana para ver el cambio.</p>
+        <div class="mural">
+            <img class="baja" src="imagen.svg" alt="Foto 1">
+            <img class="alta" src="imagen.svg" alt="Foto 2">
+            <img class="baja" src="imagen.svg" alt="Foto 3">
+            <img class="alta" src="imagen.svg" alt="Foto 4">
+            <img class="baja" src="imagen.svg" alt="Foto 5">
+            <img class="alta" src="imagen.svg" alt="Foto 6">
+        </div>
+    </body>
+</html>

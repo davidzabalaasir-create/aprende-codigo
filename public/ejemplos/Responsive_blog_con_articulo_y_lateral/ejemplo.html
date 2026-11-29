@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Responsive · blog con artículo y lateral</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.blog {
+    display: grid;
+    gap: 16px;
+}
+
+.blog > * {
+    padding: 16px;
+    background: white;
+    border-radius: 12px;
+}
+
+.blog img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+}
+
+.blog h1 {
+    font-size: clamp(1.5rem,4vw,2.2rem);
+}
+
+@media (min-width:800px) {
+    .blog {
+        grid-template-columns: 2fr 1fr;
+        align-items: start;
+    }
+}
+</style>
+    </head>
+    <body>
+        <!-- Artículo con imagen fluida y barra lateral que baja al final en pantallas pequeñas. -->
+        <p class="nota">Abre el ejemplo y cambia el ancho de la ventana para ver el cambio.</p>
+        <div class="blog">
+            <article>
+                <img src="imagen.svg" alt="Paisaje">
+                <h1>Diez trucos de CSS</h1>
+                <p>Un repaso a las propiedades que más tiempo ahorran al maquetar.</p>
+            </article>
+            <aside>
+                <h2>Etiquetas</h2>
+                <p>css · grid · flexbox</p>
+            </aside>
+        </div>
+    </body>
+</html>

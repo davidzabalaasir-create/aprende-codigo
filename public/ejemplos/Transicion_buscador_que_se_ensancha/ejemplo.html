@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Transición · buscador que se ensancha</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.buscar {
+    width: 160px;
+    padding: 10px 14px;
+    border: 2px solid #cbd5e1;
+    border-radius: 20px;
+    font-size: 15px;
+    transition: width .4s ease,border-color .4s ease;
+}
+
+.buscar:focus {
+    width: 300px;
+    border-color: #2563eb;
+    outline: none;
+}
+</style>
+    </head>
+    <body>
+        <!-- El campo de búsqueda pasa de 160px a 300px de ancho cuando recibe el foco. -->
+        <p class="nota">Haz clic dentro del campo.</p>
+        <input class="buscar" type="search" placeholder="Buscar…" aria-label="Buscar">
+    </body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Transición · enlace con flecha que avanza</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.enlace {
+    font-size: 18px;
+    color: #2563eb;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.enlace span {
+    display: inline-block;
+    transition: transform .25s ease;
+}
+
+.enlace:hover span {
+    transform: translateX(8px);
+}
+</style>
+    </head>
+    <body>
+        <!-- La flecha es un span que se desplaza con translateX cuando el ratón pasa por el enlace. -->
+        <a class="enlace" href="#">Leer el artículo <span>→</span></a>
+    </body>
+</html>

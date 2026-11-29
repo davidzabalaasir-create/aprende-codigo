@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Responsive · object-position</title>
+        <style>
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.marcos {
+    display: flex;
+    gap: 12px;
+}
+
+img {
+    width: 100px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.izquierda {
+    object-position: left;
+}
+
+.centro {
+    object-position: center;
+}
+
+.derecha {
+    object-position: right;
+}
+</style>
+    </head>
+    <body>
+        <!-- object-position elige qué parte de la imagen se ve cuando object-fit: cover la recorta. -->
+        <div class="marcos">
+            <img class="izquierda" src="imagen.svg" alt="Paisaje de montañas">
+            <img class="centro" src="imagen.svg" alt="Paisaje de montañas">
+            <img class="derecha" src="imagen.svg" alt="Paisaje de montañas">
+        </div>
+    </body>
+</html>
