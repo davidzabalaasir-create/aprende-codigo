@@ -1,5 +1,7 @@
 # Aprende Código
 
+**👉 Abrir la aplicación: https://davidzabalaasir-create.github.io/aprende-codigo/**
+
 Aplicación web de una sola página, al estilo de W3Schools, para aprender **HTML y CSS**, **CSS avanzado**, **JavaScript** y **SQL** desde cero. Tiene 4 cursos de 5 lecciones progresivas y una **biblioteca de ejemplos** HTML/CSS que se pueden buscar y editar en vivo.
 
 Cada lección incluye:
@@ -46,7 +48,7 @@ El contenido de `dist/` es estático: se puede publicar en cualquier hosting (Gi
 
 ### Publicar en GitHub Pages
 
-El workflow `.github/workflows/deploy.yml` ejecuta los tests, genera el build y lo publica en GitHub Pages con cada push a `main`. Para activarlo: **Settings → Pages → Source: GitHub Actions**. GitHub Pages en repositorios privados requiere un plan de pago (Pro, Team o Enterprise); con un repositorio público es gratis.
+El workflow `.github/workflows/deploy.yml` ejecuta el linter y los tests, genera el build y lo publica en GitHub Pages con cada push a `main`. Para activarlo: **Settings → Pages → Source: GitHub Actions**. GitHub Pages en repositorios privados requiere un plan de pago (Pro, Team o Enterprise); con un repositorio público es gratis.
 
 ### Actualizar la biblioteca de ejemplos
 
@@ -58,13 +60,16 @@ npm run importar-ejemplos -- "D:\Ejemplos_1000_HTML_CSS"
 
 El script genera `public/ejemplos/indice.json` (índice ligero), un `ejemplo.html` por carpeta con el CSS incrustado, las imágenes de cada ejemplo y `src/examples/examplesMeta.json`. Rechaza cualquier ejemplo que contenga `<script>`.
 
-### Tests
+### Tests y linter
 
 ```bash
-npm test
+npm test           # tests con Vitest
+npm run lint       # ESLint (eslint.config.js)
 ```
 
-Los tests comprueban que hay 3 cursos con 5 lecciones y 3 preguntas válidas cada una, que **todas las consultas SQL de ejemplo se ejecutan sin errores** sobre los datos de ejemplo, que **todos los ejemplos de JavaScript se ejecutan sin lanzar excepciones**, y también el enrutado, la traducción de errores y el formateo de la consola.
+El workflow `.github/workflows/ci.yml` ejecuta el linter, los tests y el build en cada pull request.
+
+Los tests comprueban que hay 4 cursos con 5 lecciones y 3 preguntas válidas cada una, que **todas las consultas SQL de ejemplo se ejecutan sin errores** sobre los datos de ejemplo, que **todos los ejemplos de JavaScript se ejecutan sin lanzar excepciones**, y también el enrutado, la traducción de errores y el formateo de la consola.
 
 ## Estructura del proyecto
 
@@ -95,6 +100,7 @@ src/
 public/ejemplos/             Ejemplos importados (generado por el script)
 scripts/importar-ejemplos.mjs
 tests/                       Tests del contenido, ejecutores, progreso y ejemplos
+.github/workflows/ci.yml     Linter, tests y build en cada pull request
 .github/workflows/deploy.yml Publicación en GitHub Pages
 ```
 
