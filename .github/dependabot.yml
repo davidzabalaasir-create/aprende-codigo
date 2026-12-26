@@ -8,6 +8,13 @@ updates:
     groups:
       dependencias:
         patterns: ["*"]
+    # eslint-plugin-react todavía no admite ESLint 10 y la instalación falla.
+    # Quitar este bloque cuando lo admita.
+    ignore:
+      - dependency-name: "eslint"
+        versions: [">=10"]
+      - dependency-name: "@eslint/js"
+        versions: [">=10"]
     commit-message:
       prefix: "deps"
 
