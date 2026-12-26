@@ -13,8 +13,8 @@
     "importar-ejemplos": "node scripts/importar-ejemplos.mjs"
   },
   "dependencies": {
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "sql.js": "^1.11.0"
   },
   "devDependencies": {
