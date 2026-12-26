@@ -1,6 +1,6 @@
 name: Pruebas
 
-# En main las pruebas ya se ejecutan al publicar (deploy.yml)
+# En main el linter y las pruebas ya se ejecutan al publicar (deploy.yml)
 on:
   pull_request:
 
@@ -18,5 +18,6 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - run: npm run lint
       - run: npm test
       - run: npm run build
