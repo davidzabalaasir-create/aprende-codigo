@@ -1,8 +1,10 @@
 # Aprende Código
 
-**👉 Abrir la aplicación: https://davidzabalaasir-create.github.io/aprende-codigo/**
-
 Aplicación web de una sola página, al estilo de W3Schools, para aprender **HTML y CSS**, **CSS avanzado**, **JavaScript** y **SQL** desde cero. Tiene 4 cursos de 5 lecciones progresivas y una **biblioteca de ejemplos** HTML/CSS que se pueden buscar y editar en vivo.
+
+**🌐 Web:** https://davidzabalaasir-create.github.io/aprende-codigo/
+
+![Lección de HTML con la explicación, un ejemplo y el editor en vivo](.github/captura.webp)
 
 Cada lección incluye:
 
@@ -22,13 +24,13 @@ Cada lección incluye:
 
 ## Tecnología
 
-- **React 18** con **Vite 5** (JavaScript + JSX), sin router externo. Las lecciones se navegan con rutas hash (`#/sql/3`): no se recarga la página, funcionan los botones Atrás/Adelante y el build estático se puede servir desde cualquier carpeta.
+- **React 18** con **Vite 8** (JavaScript + JSX), sin router externo. Las lecciones se navegan con rutas hash (`#/sql/3`): no se recarga la página, funcionan los botones Atrás/Adelante y el build estático se puede servir desde cualquier carpeta.
 - **sql.js** para SQL y **Vitest** para los tests.
 - CSS plano con variables. No hay ninguna librería de interfaz.
 
 ## Requisitos
 
-- Node.js 18 o superior (probado con Node 24) y npm.
+- Node.js 22.12 o superior y npm.
 
 ## Instalación y ejecución
 
@@ -130,3 +132,7 @@ Después de editar el contenido, ejecuta `npm test` para comprobar que los ejemp
 - La salida de la consola usa `role="log"` y las tablas SQL llevan `caption` y `th scope="col"`.
 - Colores con contraste AA, foco visible y soporte de `prefers-reduced-motion`.
 - Diseño responsive: por debajo de 900 px el menú lateral pasa a ser un panel desplegable (se cierra con <kbd>Esc</kbd>) y, por debajo de 1100 px, el editor y el resultado se apilan en vertical.
+
+## Licencia
+
+© 2026 David Zabala. Publicado bajo licencia [MIT](LICENSE).
