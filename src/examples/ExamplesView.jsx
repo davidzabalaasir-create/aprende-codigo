@@ -23,7 +23,10 @@ export function ExamplesView() {
   }, []);
 
   // Una búsqueda nueva vuelve a la primera página.
-  useEffect(() => setVisible(PAGE_SIZE), [query, category]);
+  const changeFilter = (setFilter) => (event) => {
+    setFilter(event.target.value);
+    setVisible(PAGE_SIZE);
+  };
 
   const results = useMemo(() => filterExamples(items, query, category), [items, query, category]);
   const shown = results.slice(0, visible);
@@ -46,12 +49,12 @@ export function ExamplesView() {
             type="search"
             value={query}
             placeholder="Ej.: flex centrado, hover, tabla…"
-            onChange={(event) => setQuery(event.target.value)}
+            onChange={changeFilter(setQuery)}
           />
         </div>
         <div className="field">
           <label htmlFor={`${id}-categoria`}>Categoría</label>
-          <select id={`${id}-categoria`} value={category} onChange={(event) => setCategory(event.target.value)}>
+          <select id={`${id}-categoria`} value={category} onChange={changeFilter(setCategory)}>
             <option value="">Todas las categorías</option>
             {EXAMPLE_CATEGORIES.map((name) => (
               <option key={name} value={name}>
